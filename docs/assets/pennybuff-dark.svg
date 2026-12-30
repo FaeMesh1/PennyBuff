@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="536" height="132" viewBox="0 0 536 132">
+  <title>PennyBuff</title>
+<g transform="translate(18 14) skewX(-6)" fill-rule="evenodd">
+  <path fill="#f1f8f9" transform="translate(0 0)" d="M1 80V18Q1 10 9 10H31C51 10 62 19 62 36C62 53 50 63 31 63H19V80ZM19 48H30C39 48 44 44 44 36C44 28 39 25 30 25H19Z"/>
+  <path fill="#f1f8f9" transform="translate(61 0)" d="M55 57H18Q20 68 32 68C38 68 44 66 49 62L55 73Q45 82 30 82C12 82 1 70 1 53C1 36 13 24 29 24C46 24 56 36 56 51Q56 54 55 57ZM18 47H40Q39 37 29 37Q20 37 18 47Z"/>
+  <path fill="#f1f8f9" transform="translate(120 0)" d="M1 80V26H17V33Q23 24 36 24Q56 24 56 47V80H38V50Q38 39 30 39Q19 39 19 52V80Z"/>
+  <path fill="#f1f8f9" transform="translate(181 0)" d="M1 80V26H17V33Q23 24 36 24Q56 24 56 47V80H38V50Q38 39 30 39Q19 39 19 52V80Z"/>
+  <path fill="#f1f8f9" transform="translate(242 0)" d="M0 26H19L31 61L42 26H60L39 82C34 95 26 101 13 101Q7 101 1 99L4 86Q9 87 13 87Q20 87 23 80Z"/>
+  <path fill="#62e0c5" transform="translate(306 0)" d="M1 80V10H34C51 10 60 17 60 29Q60 40 50 44Q63 48 63 60C63 73 53 80 35 80ZM19 38H32Q42 38 42 31Q42 24 32 24H19ZM19 66H34Q45 66 45 59Q45 51 34 51H19Z"/>
+  <path fill="#62e0c5" transform="translate(372 0)" d="M1 26H19V56Q19 67 28 67Q39 67 39 54V26H57V80H41V73C37 79 31 82 22 82Q1 82 1 59Z"/>
+  <path fill="#62e0c5" transform="translate(432 0)" d="M9 80V40H1V26H9C9 12 18 4 32 4Q39 4 44 6L41 19Q37 18 34 18Q26 18 26 26H47C47 11 56 4 71 4Q78 4 83 6L80 19Q76 18 72 18Q64 18 64 26H80V40H65V80H47V40H27V80Z"/>
+</g>
+</svg>

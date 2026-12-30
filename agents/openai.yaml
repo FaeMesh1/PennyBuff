@@ -1,0 +1,9 @@
+interface:
+  display_name: "PennyBuff"
+  short_description: "Write an English 3D modeling prompt in chat"
+  icon_large: "./agents/pennybuff.png"
+  brand_color: "#00786F"
+  default_prompt: "Use $pennybuff to write an English 3D modeling prompt for a tiny ramen shop on the back of a giant rubber duck."
+
+policy:
+  allow_implicit_invocation: true

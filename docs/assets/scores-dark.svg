@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="304" viewBox="0 0 840 304" role="img">
+<title>Mean English prompt scores out of 10 across 40 briefs</title>
+<g font-family="Arial, Helvetica, sans-serif">
+<circle cx="15.00" cy="17.00" r="5" fill="#0D1117" stroke="#AFBFCB" stroke-width="2.6"/>
+<text x="29.00" y="22.18" text-anchor="start" font-size="15" font-weight="400" fill="#AFBFCB">Direct</text>
+<circle cx="110.00" cy="17.00" r="5" fill="#54E4CA" stroke="#54E4CA" stroke-width="2.6"/>
+<text x="124.00" y="22.18" text-anchor="start" font-size="15" font-weight="700" fill="#54E4CA">With PennyBuff</text>
+<text x="796.00" y="21.83" text-anchor="middle" font-size="14" font-weight="700" fill="#AFBFCB">Gain</text>
+<rect x="306.50" y="37.00" width="1.00" height="249.00" rx="0" fill="#33464F"/>
+<text x="307.00" y="21.48" text-anchor="middle" font-size="13" font-weight="400" fill="#AFBFCB">7</text>
+<rect x="379.33" y="37.00" width="1.00" height="249.00" rx="0" fill="#33464F"/>
+<text x="379.83" y="21.48" text-anchor="middle" font-size="13" font-weight="400" fill="#AFBFCB">7.5</text>
+<rect x="452.17" y="37.00" width="1.00" height="249.00" rx="0" fill="#33464F"/>
+<text x="452.67" y="21.48" text-anchor="middle" font-size="13" font-weight="400" fill="#AFBFCB">8</text>
+<rect x="525.00" y="37.00" width="1.00" height="249.00" rx="0" fill="#33464F"/>
+<text x="525.50" y="21.48" text-anchor="middle" font-size="13" font-weight="400" fill="#AFBFCB">8.5</text>
+<rect x="597.83" y="37.00" width="1.00" height="249.00" rx="0" fill="#33464F"/>
+<text x="598.33" y="21.48" text-anchor="middle" font-size="13" font-weight="400" fill="#AFBFCB">9</text>
+<rect x="670.67" y="37.00" width="1.00" height="249.00" rx="0" fill="#33464F"/>
+<text x="671.17" y="21.48" text-anchor="middle" font-size="13" font-weight="400" fill="#AFBFCB">9.5</text>
+<rect x="743.50" y="37.00" width="1.00" height="249.00" rx="0" fill="#33464F"/>
+<text x="744.00" y="21.48" text-anchor="middle" font-size="13" font-weight="400" fill="#AFBFCB">10</text>
+<text x="10.00" y="71.52" text-anchor="start" font-size="16" font-weight="400" fill="#EBF6F7">DeepSeek V4.1 Flash-1214 High</text>
+<text x="796.00" y="71.86" text-anchor="middle" font-size="17" font-weight="700" fill="#54E4CA">+0.93</text>
+<rect x="307.00" y="60.00" width="437.00" height="2.00" rx="1" fill="#33464F"/>
+<rect x="380.36" y="59.00" width="135.05" height="4.00" rx="2" fill="#54E4CA"/>
+<circle cx="515.41" cy="61.00" r="5" fill="#54E4CA" stroke="#54E4CA" stroke-width="2.6"/>
+<text x="515.41" y="85.52" text-anchor="middle" font-size="16" font-weight="700" fill="#54E4CA">8.43</text>
+<circle cx="380.36" cy="61.00" r="5" fill="#0D1117" stroke="#AFBFCB" stroke-width="2.6"/>
+<text x="380.36" y="85.52" text-anchor="middle" font-size="16" font-weight="700" fill="#AFBFCB">7.50</text>
+<rect x="1.00" y="101.00" width="838.00" height="61.00" rx="10" fill="#103A39"/>
+<text x="10.00" y="137.52" text-anchor="start" font-size="16" font-weight="700" fill="#EBF6F7">DeepSeek V4.1 Flash-1214 Max</text>
+<text x="796.00" y="137.87" text-anchor="middle" font-size="17" font-weight="700" fill="#54E4CA">+1.19</text>
+<rect x="307.00" y="126.00" width="437.00" height="2.00" rx="1" fill="#33464F"/>
+<rect x="424.37" y="125.00" width="174.04" height="4.00" rx="2" fill="#54E4CA"/>
+<circle cx="598.41" cy="127.00" r="5" fill="#54E4CA" stroke="#54E4CA" stroke-width="2.6"/>
+<text x="598.41" y="151.52" text-anchor="middle" font-size="16" font-weight="700" fill="#54E4CA">9.00</text>
+<circle cx="424.37" cy="127.00" r="5" fill="#103A39" stroke="#AFBFCB" stroke-width="2.6"/>
+<text x="424.37" y="151.52" text-anchor="middle" font-size="16" font-weight="700" fill="#AFBFCB">7.81</text>
+<text x="10.00" y="203.52" text-anchor="start" font-size="16" font-weight="400" fill="#EBF6F7">GPT-6.2 Sol High</text>
+<text x="796.00" y="203.87" text-anchor="middle" font-size="17" font-weight="700" fill="#54E4CA">+0.44</text>
+<rect x="307.00" y="192.00" width="437.00" height="2.00" rx="1" fill="#33464F"/>
+<rect x="542.87" y="191.00" width="63.73" height="4.00" rx="2" fill="#54E4CA"/>
+<circle cx="606.60" cy="193.00" r="5" fill="#54E4CA" stroke="#54E4CA" stroke-width="2.6"/>
+<text x="606.60" y="217.52" text-anchor="middle" font-size="16" font-weight="700" fill="#54E4CA">9.06</text>
+<circle cx="542.87" cy="193.00" r="5" fill="#0D1117" stroke="#AFBFCB" stroke-width="2.6"/>
+<text x="542.87" y="217.52" text-anchor="middle" font-size="16" font-weight="700" fill="#AFBFCB">8.62</text>
+<text x="10.00" y="269.52" text-anchor="start" font-size="16" font-weight="400" fill="#EBF6F7">GPT-6.3 Astra Max</text>
+<rect x="307.00" y="258.00" width="437.00" height="2.00" rx="1" fill="#33464F"/>
+<circle cx="694.76" cy="259.00" r="5" fill="#0D1117" stroke="#AFBFCB" stroke-width="2.6"/>
+<text x="694.76" y="283.52" text-anchor="middle" font-size="16" font-weight="700" fill="#AFBFCB">9.66</text>
+</g>
+</svg>

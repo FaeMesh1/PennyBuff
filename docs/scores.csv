@@ -1,0 +1,41 @@
+id,category,brief_type,flash_high_direct,flash_high_pennybuff,flash_max_direct,flash_max_pennybuff,sol_high_direct,sol_high_pennybuff,astra_max_reference,flash_high_preference,flash_max_preference,sol_high_preference,flash_high_direct_ready,flash_high_pennybuff_ready,flash_max_direct_ready,flash_max_pennybuff_ready,sol_high_direct_ready,sol_high_pennybuff_ready,astra_max_reference_ready
+01,object,short,8.02083333,9.14583333,7.45833333,9.47916667,8.66666667,8.8125,9.08333333,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+02,object,specific,7.58333333,7.52083333,8.41666667,9.125,8.60416667,9.125,9.79166667,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+03,object,short,7.79166667,9.08333333,7.8125,7.6875,8.83333333,9.25,9.6875,PennyBuff,Direct,PennyBuff,1,1,1,1,1,1,1
+04,object,specific,6.54166667,6.58333333,6.25,8.91666667,8.6875,8.91666667,9.625,No winner,PennyBuff,PennyBuff,0,0,0,1,1,1,1
+05,object,short,7.8125,8.875,7.875,9.64583333,8.4375,8.97916667,9.4375,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+06,object,specific,7.29166667,8.5,8.125,9.4375,9.10416667,9.29166667,9.79166667,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+07,object,short,7.41666667,8.54166667,7.125,9.35416667,8.16666667,8.66666667,9.66666667,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+08,object,specific,6.47916667,8.41666667,7.91666667,7.52083333,8.375,8.875,9.70833333,PennyBuff,Direct,PennyBuff,1,1,1,0,0,1,1
+09,object,short,8.41666667,8.27083333,8.85416667,9.375,8.91666667,9.14583333,9.85416667,Direct,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+10,object,specific,8.16666667,9.02083333,7.95833333,9.54166667,8.85416667,9.16666667,9.45833333,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+11,object,short,7.54166667,8.85416667,7.58333333,8.66666667,8.91666667,9.1875,9.75,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+12,object,specific,7.39583333,9.14583333,8.4375,8.58333333,9.08333333,9.1875,9.54166667,PennyBuff,Direct,No winner,1,1,1,1,1,1,1
+13,building,short,7.9375,9.0,7.89583333,9.02083333,8.5625,8.91666667,9.6875,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+14,building,specific,6.79166667,7.41666667,7.625,8.625,8.97916667,9.25,9.70833333,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+15,building,short,7.58333333,7.70833333,7.91666667,9.125,8.08333333,9.16666667,9.60416667,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+16,building,specific,6.39583333,8.66666667,7.60416667,9.25,8.9375,9.45833333,9.60416667,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+17,building,short,7.95833333,9.29166667,8.41666667,9.02083333,8.08333333,8.85416667,9.58333333,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+18,building,specific,7.5625,8.97916667,7.72916667,9.5,8.66666667,9.25,9.72916667,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+19,building,short,7.875,7.77083333,7.66666667,9.1875,8.5625,9.0625,9.77083333,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+20,building,specific,6.91666667,9.3125,6.70833333,8.45833333,8.79166667,9.0625,9.64583333,PennyBuff,PennyBuff,PennyBuff,0,1,0,0,1,1,1
+21,building,short,7.66666667,8.0625,8.10416667,8.91666667,8.45833333,9.14583333,9.72916667,No winner,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+22,building,specific,7.04166667,7.8125,7.77083333,8.52083333,8.60416667,9.08333333,9.64583333,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+23,building,short,7.9375,9.0,7.72916667,9.0,8.4375,9.27083333,9.72916667,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+24,building,specific,6.9375,7.9375,6.625,9.5,8.5,9.14583333,9.58333333,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+25,building,short,7.33333333,8.0,7.58333333,8.875,8.25,9.20833333,9.79166667,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+26,building,specific,7.70833333,8.83333333,8.60416667,9.3125,9.02083333,8.14583333,9.4375,PennyBuff,PennyBuff,Direct,1,1,1,1,1,1,1
+27,scene,short,7.5625,8.9375,7.6875,9.33333333,8.54166667,9.04166667,9.83333333,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+28,scene,specific,7.45833333,7.5,7.5625,9.08333333,8.45833333,8.52083333,9.60416667,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+29,scene,short,6.79166667,7.75,7.9375,8.9375,8.79166667,9.4375,9.66666667,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+30,scene,specific,7.91666667,8.79166667,7.60416667,9.16666667,9.02083333,9.0,9.58333333,PennyBuff,PennyBuff,Direct,1,1,1,1,1,1,1
+31,scene,short,7.22916667,8.41666667,7.70833333,8.95833333,8.5,9.125,9.79166667,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+32,scene,specific,8.04166667,9.29166667,7.29166667,9.39583333,8.4375,9.0,9.375,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+33,scene,short,7.39583333,8.72916667,7.3125,9.20833333,8.64583333,9.0625,9.77083333,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+34,scene,specific,8.0625,7.9375,8.60416667,9.04166667,9.08333333,9.3125,9.75,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+35,scene,short,7.35416667,8.5625,8.10416667,8.9375,8.35416667,8.95833333,9.625,PennyBuff,PennyBuff,PennyBuff,0,1,1,1,1,1,1
+36,scene,specific,7.95833333,7.9375,8.625,9.1875,7.95833333,9.08333333,9.66666667,Direct,PennyBuff,PennyBuff,1,0,1,1,1,1,1
+37,scene,short,7.85416667,8.8125,7.41666667,9.375,8.64583333,9.0625,9.77083333,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+38,scene,specific,7.16666667,7.16666667,8.20833333,7.22916667,8.64583333,8.83333333,9.875,Direct,Direct,PennyBuff,1,0,1,0,1,1,1
+39,scene,short,7.39583333,8.58333333,7.70833333,9.14583333,8.45833333,9.25,9.70833333,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1
+40,scene,specific,7.85416667,9.0625,8.66666667,9.375,8.64583333,8.95833333,9.8125,PennyBuff,PennyBuff,PennyBuff,1,1,1,1,1,1,1

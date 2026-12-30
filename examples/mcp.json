@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meshbrief": {
+      "command": "meshbrief-mcp",
+      "args": []
+    }
+  }
+}

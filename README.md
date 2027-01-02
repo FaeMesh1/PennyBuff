@@ -1,4 +1,8 @@
 <p align="center">
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/pennybuff-dark.svg">
     <img src="docs/assets/pennybuff.svg" width="208" alt="PennyBuff">

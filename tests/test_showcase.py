@@ -34,6 +34,22 @@ def anchors(text: str) -> set[str]:
 
 
 class ShowcaseTests(unittest.TestCase):
+    def test_chinese_page_shares_gallery_and_original_english_prompts(self) -> None:
+        en = (ROOT / "README.md").read_text(encoding="utf-8")
+        zh = (ROOT / "README.zh-CN.md").read_text(encoding="utf-8")
+        self.assertIn(distribute.LANGUAGE_LINK, en)
+        self.assertIn('href="README.md"', zh)
+        for pattern in (
+            r"```text\n((?:Use Blender\.|Create a )[^`]+)\n```",
+            r"docs/assets/[\w-]+\.(?:webp|jpg|blend\?raw=1)",
+            r"docs/assets/scores[\w-]*\.svg",
+        ):
+            with self.subTest(pattern=pattern):
+                originals = re.findall(pattern, en)
+                self.assertTrue(originals)
+                self.assertCountEqual(re.findall(pattern, zh), originals)
+        self.assertIn("downloads/pennybuff.zip?raw=1", zh)
+
     def test_shipyard_request_matches_the_download(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         feature = readme.split("\n## Inside PennyBuff\n")[0]

@@ -66,6 +66,26 @@ class PackagingTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 distribute.safe_bytes("sample.txt", data)
 
+    def test_localized_readme_keeps_privacy_and_language_guards(self):
+        page = "README.zh-CN.md"
+        self.assertIn(page, distribute.SOURCE)
+        self.assertNotIn(page, distribute.SKILL)
+        label = distribute.LANGUAGE_LINK.encode()
+        glyph = chr(0x4E00).encode()
+        for prefix in ("", "PennyBuff-0.1.1/", "meshbrief-0.1.1/"):
+            name = prefix + page
+            self.assertEqual(distribute.safe_bytes(name, glyph), glyph)
+            for private in (b"sk-" + b"q" * 20, b"/home/" + b"tester/sample", b"\0"):
+                with self.subTest(name=name, data=private), self.assertRaises(ValueError):
+                    distribute.safe_bytes(name, glyph + b" " + private)
+        for name in ("README.md", "meshbrief.egg-info/PKG-INFO", "wheel.dist-info/METADATA"):
+            self.assertEqual(distribute.safe_bytes(name, label), label)
+            with self.assertRaises(ValueError):
+                distribute.safe_bytes(name, label + glyph)
+        for name in ("docs/" + page, "pennybuff/" + page, "SKILL.md"):
+            with self.assertRaises(ValueError):
+                distribute.safe_bytes(name, glyph)
+
     def test_install_is_isolated_and_preserves_existing_skill(self):
         with tempfile.TemporaryDirectory() as tmp:
             installed = distribute.install(Path(tmp) / "agent skills")

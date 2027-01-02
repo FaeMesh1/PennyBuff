@@ -81,6 +81,7 @@ SOURCE = (
     ".github/workflows/ci.yml",
     "AGENTS.md",
     "README.md",
+    "README.zh-CN.md",
     "CHANGELOG.md",
     "CONTRIBUTING.md",
     "SECURITY.md",
@@ -128,8 +129,11 @@ SOURCE = (
     "tests/fixtures/briefs.json",
 )
 # The allowlist is the primary boundary. These checks catch accidental additions inside a file.
+CJK = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
+CHINESE_PAGE = re.compile(r"(?:(?:PennyBuff|meshbrief)-\d+\.\d+\.\d+/)?README\.zh-CN\.md")
+LANGUAGE_LINK = '<a href="README.zh-CN.md">\u7b80\u4f53\u4e2d\u6587</a>'
 SUSPICIOUS = re.compile(
-    r"[\u3400-\u9fff\uf900-\ufaff]|[A-Za-z]:[\\/]+(?:Users|Documents and Settings)[\\/]|"
+    r"[A-Za-z]:[\\/]+(?:Users|Documents and Settings)[\\/]|"
     r"/(?:home|Users)/[^/\s]+/|\bsk-(?:proj-)?[a-z0-9_-]{16,}|"
     r"\b(?:ghp_|github_pat_)\w{22,}|-----BEGIN [A-Z ]*PRIVATE KEY-----|"
     r"\b(?:api[_-]?key|access[_-]?token|password)\s*[:=]\s*['\"]?[a-z0-9_./+-]{14,}",
@@ -165,7 +169,12 @@ def safe_bytes(name: str, raw: bytes) -> bytes:
         return raw
     body = raw.decode("utf-8")
     if "\0" in body or SUSPICIOUS.search(body):
-        raise ValueError(f"Inspect {name} for private data or non-English text.")
+        raise ValueError(f"Inspect {name} for private data or binary content.")
+    # The English README is also embedded in Python distribution metadata.
+    if rel.name in {"README.md", "PKG-INFO", "METADATA"}:
+        body = body.replace(LANGUAGE_LINK, "")
+    if not CHINESE_PAGE.fullmatch(name) and CJK.search(body):
+        raise ValueError(f"Inspect {name} for unexpected non-English text.")
     return raw
 
 
